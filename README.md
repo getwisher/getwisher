@@ -9,7 +9,7 @@
 | [marafet-booking-pwa](https://github.com/getwisher/marafet-booking-pwa) | PWA онлайн-записи для детейлинг-студий, мультитенантность | React · Vite · Supabase · Playwright | — |
 | [marafet-website](https://github.com/getwisher/marafet-website) | Сайт студии с ИИ-консультантом и scroll-анимациями | Next.js 16 · React 19 · Tailwind 4 | [marafet-45.vercel.app](https://marafet-45.vercel.app) |
 | [svoy-mekhanik-bot](https://github.com/getwisher/svoy-mekhanik-bot) | Telegram-бот: регламент ТО, напоминания, ИИ с лимитами расхода | Python · aiogram 3 · SQLite · pytest | — |
-| [enterior](https://github.com/getwisher/designstudio) | Сайт дизайн-студии интерьеров, статический экспорт | Next.js · static export | [getwisher.github.io/enterior](https://getwisher.github.io/enterior/) |
+| [designstudio — ENTERIOR](https://github.com/getwisher/designstudio) | Сайт дизайн-студии интерьеров, статический экспорт | Next.js 16 · React 19 · Tailwind 4 | [getwisher.github.io/enterior](https://getwisher.github.io/enterior/) |
 | [kapsula-website](https://github.com/getwisher/kapsula-website) | Сайт beauty-студии: посадочные страницы, ИИ-помощник | Next.js 16 · React 19 · Tailwind 4 | — |
 | [devochki-website](https://github.com/getwisher/devochki-website) | Сайт салона красоты: mobile-first, запись в WhatsApp | Next.js 16 · React 19 · Tailwind 4 | — |
 
