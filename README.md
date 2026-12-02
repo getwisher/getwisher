@@ -10,6 +10,8 @@
 | [marafet-website](https://github.com/getwisher/marafet-website) | Маркетинговый сайт студии: кастомные scroll-анимации, ИИ-консультант, заявки в Telegram, JSON-LD | Next.js 16 · React 19 · Tailwind 4 | [marafet-45.vercel.app](https://marafet-45.vercel.app) |
 | [svoy-mekhanik-bot](https://github.com/getwisher/svoy-mekhanik-bot) | Telegram-бот «Свой механик»: регламент ТО, напоминания, подбор сервисов по городу, ИИ-консультант с лимитами расхода, подписка через Tribute | Python · aiogram 3 · SQLite · OpenStreetMap · pytest | — |
 | [enterior](https://github.com/getwisher/designstudio) | Сайт дизайн-студии интерьеров: статический экспорт, OG-разметка, публикация на GitHub Pages | Next.js · static export | [getwisher.github.io/enterior](https://getwisher.github.io/enterior/) |
+| [kapsula-website](https://github.com/getwisher/kapsula-website) | Сайт beauty-студии: посадочные страницы, конструктор свадебного образа, ИИ-помощник, Яндекс Метрика с целями | Next.js 16 · React 19 · Tailwind 4 | — |
+| [devochki-website](https://github.com/getwisher/devochki-website) | Сайт салона красоты: mobile-first, запись через WhatsApp deep-link с предзаполненной услугой | Next.js 16 · React 19 · Tailwind 4 | — |
 
 ## Стек
 
